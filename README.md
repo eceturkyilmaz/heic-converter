@@ -5,10 +5,12 @@ Adds "Convert to JPG" and "Convert to PNG" to the Windows right-click menu for H
 ## Use
 
 1. Select one or more HEIC files (up to 100) in File Explorer.
-2. Right-click and choose **Show more options** (or press Shift+F10).
+2. Hold **Shift** and right-click one of them (or press **Shift+F10**). This opens the full menu.
 3. Choose **Convert to JPG** or **Convert to PNG**.
 
-For more than 100 photos, right-click the folder that contains them and choose **Show more options > Convert HEIC photos to JPG**. Subfolders are not included.
+On some versions of Windows 11 you can also right-click normally and choose **Show more options**. Newer versions may not have that option.
+
+For more than 100 photos, hold **Shift**, right-click the folder that contains them and choose **Convert HEIC photos to JPG**. Subfolders are not included.
 
 New images are saved next to the originals. The originals are not changed, and existing files are never overwritten: you get `photo (1).jpg` instead.
 
