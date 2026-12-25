@@ -43,8 +43,8 @@ def install():
             with winreg.CreateKey(k, "command") as c:
                 winreg.SetValueEx(c, None, 0, winreg.REG_SZ,
                                   f'"{pythonw}" "{script}" --format {fmt} "%1"')
-    print("\nDone. Right-click HEIC files, choose 'Show more options',"
-          "\nthen 'Convert to JPG' or 'Convert to PNG'.")
+    print("\nDone. Hold Shift and right-click HEIC files,"
+          "\nthen choose 'Convert to JPG' or 'Convert to PNG'.")
 
 
 def uninstall():
